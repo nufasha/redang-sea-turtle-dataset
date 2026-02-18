@@ -1,23 +1,14 @@
-
 # Redang Sea Turtle Head Image Dataset
 
-## About
-A collection of head region images from 20 individual sea turtles 
-at Redang Island, Malaysia. Each individual may have multiple 
-images from different angles.
+## 📁 **Dataset Access**
 
-## Dataset Contents
-- **20 individual sea turtles** 
-- **Images**: High-resolution photos of head region
+The full image dataset is available on Google Drive:
 
-## File Structure
-- `/images` - All turtle head images
-- `README.md` - This file
+🔗 **Download Link:** [Redang Sea Turtle Head Images](https://drive.google.com/drive/folders/1LvrQoy4zH6C2rKrHHdky2RkIq7cYOzC7?usp=drive_link)
 
-## Usage
-This dataset can be used for:
-- Sea turtle identification studies
-- Computer vision / machine learning projects
 
-## Citation
-If using this dataset, please cite: 
+## 🐢 **About the Dataset**
+Head region images from 20 individual sea turtles collected at Redang Island, Malaysia. 
+
+## 📥 **How to Use**
+1. Download the images from the Google Drive link above
